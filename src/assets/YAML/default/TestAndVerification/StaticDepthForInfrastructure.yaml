@@ -268,6 +268,15 @@ Test and Verification:
       comments: ""
     Test the cloud configuration:
       uuid: 46d6a2a8-f9dc-4c15-9fc8-1723cfecbddc
+      description:
+        Infrastructure as code (e.g. Terraform, CloudFormation or Kubernetes
+        manifests) and other cloud configuration definitions can be scanned
+        statically, before deployment, for misconfigurations such as publicly
+        exposed storage, permissive network rules or missing encryption.
+        Tools like Checkov and KICS evaluate these definitions against
+        security policies and best-practice rules. This complements runtime
+        checks like kube-bench, which audits a running Kubernetes host
+        against the CIS Benchmarks.
       risk:
         Standard hardening practices for cloud environments are not performed
         leading to vulnerabilities.
@@ -282,6 +291,8 @@ Test and Verification:
       level: 2
       implementation:
         - $ref: src/assets/YAML/default/implementations.yaml#/implementations/kube-bench
+        - $ref: src/assets/YAML/default/implementations.yaml#/implementations/checkov
+        - $ref: src/assets/YAML/default/implementations.yaml#/implementations/kics
       references:
         samm2:
           - V-ST-A-1
