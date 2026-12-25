@@ -27,8 +27,8 @@ function readYaml($file) {
         $fragment = trim($fragment, "/ ");
     }
     if (!file_exists($file)) {
-        echo "$file doesn't exists or can not be accessed";
-        exit;
+        fwrite(STDERR, "$file doesn't exists or can not be accessed\n");
+        exit(1);
     }
     $ret = yaml_parse(
         file_get_contents($file)
