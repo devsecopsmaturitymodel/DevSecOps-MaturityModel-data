@@ -79,6 +79,21 @@ implementations:
     uuid: 9af7624e-0729-4eeb-b257-ebaf65f70355
     name: A Point in Time Recovery for databases should be implemented.
     tags: []
+  velero:
+    uuid: e9ec7919-edf4-408d-881b-1b766a328dac
+    name: Velero
+    tags: [backup, kubernetes]
+    url: https://github.com/velero-io/velero
+    description: |-
+      Tool to back up and restore Kubernetes cluster resources and persistent volumes.
+  nist-sp-800-34:
+    uuid: b1e79723-bb12-4fe8-b9c3-962423e48095
+    name: NIST SP 800-34 Contingency Planning Guide for Federal Information Systems
+    tags: [backup, documentation]
+    url: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
+    description: |-
+      Guide to contingency planning, including recovery objectives, backup and recovery
+      strategies, and plan testing.
   blue-green-deployment:
     uuid: 4fb3d95c-07c0-4cbb-b396-5054aba751c2
     name: Blue/Green Deployments
